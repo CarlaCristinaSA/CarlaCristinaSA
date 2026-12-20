@@ -4,7 +4,7 @@
 
 <img src="https://imgur.com/zeuHIk9.gif" width="125" alt="A little animated cat" />
 
-<h1>Carla Cristina </h1>
+<h1>Carla Cristina</h1>
 
 <samp>Full Stack Development · Software Engineering · Product Owner · Requirements Analyst</samp>
 
@@ -51,165 +51,224 @@ Minha experiência abrange desenvolvimento web e mobile, avaliação da Interaç
 <div align="center">
 
 <p>
-  <b>Development · Desenvolvimento</b><br />
-  <img src="https://skillicons.dev/icons?i=js&amp;theme=light" width="36" height="36" alt="JavaScript" title="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=react&amp;theme=light" width="36" height="36" alt="React" title="React" />
-  <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=light" width="36" height="36" alt="Node.js" title="Node.js" />
-  <img src="https://skillicons.dev/icons?i=express&amp;theme=light" width="36" height="36" alt="Express.js" title="Express.js" />
-  <img src="https://reactnative.dev/img/header_logo.svg" width="36" height="36" alt="React Native" title="React Native" />
-  <img src="https://cdn.simpleicons.org/expo/000020" width="36" height="36" alt="Expo" title="Expo" />
-  <br />
-  <sub>JavaScript · React · Node.js · Express.js · React Native · Expo</sub>
+  <b>Frontend</b>
 </p>
 
 <p>
-  <b>Data & infrastructure · Dados e infraestrutura</b><br />
-  <img src="https://skillicons.dev/icons?i=postgres&amp;theme=light" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="https://skillicons.dev/icons?i=prisma&amp;theme=light" width="36" height="36" alt="Prisma" title="Prisma" />
-  <img src="https://skillicons.dev/icons?i=docker&amp;theme=light" width="36" height="36" alt="Docker" title="Docker" />
-  <img src="https://skillicons.dev/icons?i=git&amp;theme=light" width="36" height="36" alt="Git" title="Git" />
-  <img src="https://skillicons.dev/icons?i=githubactions&amp;theme=light" width="36" height="36" alt="GitHub Actions" title="GitHub Actions" />
-  <img src="https://skillicons.dev/icons?i=vercel&amp;theme=light" width="36" height="36" alt="Vercel" title="Vercel" />
-  <br />
-  <sub>PostgreSQL · Prisma · Docker · Git · GitHub Actions · Vercel</sub>
+  <img src="https://skillicons.dev/icons?i=js&theme=light" width="52" height="52" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html&theme=light" width="52" height="52" alt="HTML" title="HTML" />
+  <img src="https://skillicons.dev/icons?i=css&theme=light" width="52" height="52" alt="CSS" title="CSS" />
+  <img src="https://skillicons.dev/icons?i=react&theme=light" width="52" height="52" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=vite&theme=light" width="52" height="52" alt="Vite" title="Vite" />
 </p>
+
+JavaScript · HTML · CSS · React · Vite
+
+<br />
+
+<p>
+  <b>Backend & Databases · Backend e Bancos de Dados</b>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=light" width="52" height="52" alt="Node.js" title="Node.js" />
+  <img src="https://skillicons.dev/icons?i=express&theme=light" width="52" height="52" alt="Express.js" title="Express.js" />
+  <img src="https://api.iconify.design/lucide/network.svg?color=%23A84470" width="52" height="52" alt="REST APIs" title="REST APIs" />
+  <img src="https://cdn.simpleicons.org/jsonwebtokens/000000" width="52" height="52" alt="JWT" title="JWT" />
+  <img src="https://api.iconify.design/lucide/database.svg?color=%23A84470" width="52" height="52" alt="SQL" title="SQL" />
+  <img src="https://skillicons.dev/icons?i=postgres&theme=light" width="52" height="52" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=light" width="52" height="52" alt="MySQL" title="MySQL" />
+  <img src="https://skillicons.dev/icons?i=sqlite&theme=light" width="52" height="52" alt="SQLite" title="SQLite" />
+  <img src="https://skillicons.dev/icons?i=prisma&theme=light" width="52" height="52" alt="Prisma" title="Prisma" />
+</p>
+
+Node.js · Express.js · REST APIs · JWT · SQL  
+PostgreSQL · MySQL · SQLite · Prisma
+
+<br />
+
+<p>
+  <b>Mobile</b>
+</p>
+
+<p>
+  <img src="https://reactnative.dev/img/header_logo.svg" width="52" height="52" alt="React Native" title="React Native" />
+  <img src="https://cdn.simpleicons.org/expo/000020" width="52" height="52" alt="Expo" title="Expo" />
+  <img src="https://skillicons.dev/icons?i=androidstudio&theme=light" width="52" height="52" alt="Android Studio" title="Android Studio" />
+  <img src="https://reactnativepaper.com/static/apple-touch-icon-804424d277894ff97fe3f7346c39fc9d.png" width="52" height="52" alt="React Native Paper" title="React Native Paper" />
+</p>
+
+React Native · Expo · Android Studio · React Native Paper
+
+<br />
+
+<p>
+  <b>DevOps & Cloud</b>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker&theme=light" width="52" height="52" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=git&theme=light" width="52" height="52" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github&theme=light" width="52" height="52" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=githubactions&theme=light" width="52" height="52" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=bash&theme=light" width="52" height="52" alt="Bash" title="Bash" />
+  <img src="https://skillicons.dev/icons?i=vercel&theme=light" width="52" height="52" alt="Vercel" title="Vercel" />
+</p>
+
+Docker · Git · GitHub · GitHub Actions · Bash · Vercel
+
+<br />
+
+<p>
+  <b>Quality & Automation · Qualidade e Automação</b>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=jest&theme=light" width="52" height="52" alt="Jest" title="Jest" />
+  <img src="https://skillicons.dev/icons?i=vitest&theme=light" width="52" height="52" alt="Vitest" title="Vitest" />
+  <img src="https://cdn.simpleicons.org/junit5/25A162" width="52" height="52" alt="JUnit" title="JUnit" />
+  <img src="https://skillicons.dev/icons?i=postman&theme=light" width="52" height="52" alt="Postman" title="Postman" />
+  <img src="https://cdn.simpleicons.org/eslint/4B32C3" width="52" height="52" alt="ESLint" title="ESLint" />
+  <img src="https://cdn.simpleicons.org/prettier/F7B93E" width="52" height="52" alt="Prettier" title="Prettier" />
+  <img src="https://cdn.simpleicons.org/dependabot/025E8C" width="52" height="52" alt="Dependabot" title="Dependabot" />
+</p>
+
+Jest · Vitest · JUnit · Postman · ESLint · Prettier · Dependabot
+
+<br />
+
+<p>
+  <b>Development & Productivity · Desenvolvimento e Produtividade</b>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma&theme=light" width="52" height="52" alt="Figma" title="Figma — developer handoff" />
+  <img src="https://skillicons.dev/icons?i=notion&theme=light" width="52" height="52" alt="Notion" title="Notion" />
+  <img src="https://skillicons.dev/icons?i=vscode&theme=light" width="52" height="52" alt="VS Code" title="VS Code" />
+  <img src="https://skillicons.dev/icons?i=eclipse&theme=light" width="52" height="52" alt="Eclipse" title="Eclipse" />
+  <img src="https://cdn.simpleicons.org/clickup/7B68EE" width="52" height="52" alt="ClickUp" title="ClickUp" />
+</p>
+
+Figma (Dev) · Notion · VS Code · Eclipse · ClickUp
 
 </div>
 
+<br />
+
 <details>
-<summary><b>All technologies & tools · Todas as tecnologias e ferramentas</b></summary>
+<summary><b>More technologies & tools · Mais tecnologias e ferramentas</b></summary>
+
+<br />
 
 <div align="center">
 
 <p>
-  <b>Languages · Linguagens</b><br />
-  <img src="https://skillicons.dev/icons?i=c&amp;theme=light" width="33" height="33" alt="C" title="C" />
-  <img src="https://skillicons.dev/icons?i=java&amp;theme=light" width="33" height="33" alt="Java" title="Java" />
-  <img src="https://skillicons.dev/icons?i=go&amp;theme=light" width="33" height="33" alt="Go" title="Go" />
-  <img src="https://skillicons.dev/icons?i=py&amp;theme=light" width="33" height="33" alt="Python" title="Python" />
-  <img src="https://skillicons.dev/icons?i=js&amp;theme=light" width="33" height="33" alt="JavaScript" title="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=ts&amp;theme=light" width="33" height="33" alt="TypeScript" title="TypeScript" />
-  <img src="https://skillicons.dev/icons?i=php&amp;theme=light" width="33" height="33" alt="PHP" title="PHP" />
-  <img src="https://api.iconify.design/lucide/database.svg?color=%23A84470" width="33" height="33" alt="SQL" title="Database symbol (Lucide)" />
-  <br />
-  <sub>C · Java · Go · Python · JavaScript · TypeScript · PHP · SQL</sub>
+  <b>Programming languages · Linguagens de programação</b>
 </p>
 
 <p>
-  <b>Frontend</b><br />
-  <img src="https://skillicons.dev/icons?i=html&amp;theme=light" width="33" height="33" alt="HTML" title="HTML" />
-  <img src="https://skillicons.dev/icons?i=css&amp;theme=light" width="33" height="33" alt="CSS" title="CSS" />
-  <img src="https://skillicons.dev/icons?i=react&amp;theme=light" width="33" height="33" alt="React" title="React" />
-  <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=light" width="33" height="33" alt="Next.js" title="Next.js" />
-  <img src="https://skillicons.dev/icons?i=vue&amp;theme=light" width="33" height="33" alt="Vue.js" title="Vue.js" />
-  <img src="https://skillicons.dev/icons?i=bootstrap&amp;theme=light" width="33" height="33" alt="Bootstrap" title="Bootstrap" />
-  <img src="https://skillicons.dev/icons?i=vite&amp;theme=light" width="33" height="33" alt="Vite" title="Vite" />
-  <br />
-  <sub>HTML · CSS · React · Next.js · Vue.js · Bootstrap · Vite</sub>
+  <img src="https://skillicons.dev/icons?i=c&theme=light" width="52" height="52" alt="C" title="C" />
+  <img src="https://skillicons.dev/icons?i=java&theme=light" width="52" height="52" alt="Java" title="Java" />
+  <img src="https://skillicons.dev/icons?i=go&theme=light" width="52" height="52" alt="Go" title="Go" />
+  <img src="https://skillicons.dev/icons?i=py&theme=light" width="52" height="52" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=ts&theme=light" width="52" height="52" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=php&theme=light" width="52" height="52" alt="PHP" title="PHP" />
+</p>
+
+C · Java · Go · Python · TypeScript · PHP
+
+<br />
+
+<p>
+  <b>Web Frameworks</b>
 </p>
 
 <p>
-  <b>Backend & APIs</b><br />
-  <img src="https://skillicons.dev/icons?i=nodejs&amp;theme=light" width="33" height="33" alt="Node.js" title="Node.js" />
-  <img src="https://skillicons.dev/icons?i=express&amp;theme=light" width="33" height="33" alt="Express.js" title="Express.js" />
-  <img src="https://skillicons.dev/icons?i=nestjs&amp;theme=light" width="33" height="33" alt="NestJS" title="NestJS" />
-  <img src="https://skillicons.dev/icons?i=spring&amp;theme=light" width="33" height="33" alt="Spring Boot" title="Spring Boot" />
-  <img src="https://skillicons.dev/icons?i=fastapi&amp;theme=light" width="33" height="33" alt="FastAPI" title="FastAPI" />
-  <img src="https://skillicons.dev/icons?i=django&amp;theme=light" width="33" height="33" alt="Django" title="Django" />
-  <img src="https://api.iconify.design/lucide/network.svg?color=%23A84470" width="33" height="33" alt="REST APIs" title="API network symbol (Lucide)" />
-  <img src="https://cdn.simpleicons.org/jsonwebtokens/000000" width="33" height="33" alt="JWT" title="JWT" />
-  <br />
-  <sub>Node.js · Express.js · NestJS · Spring Boot · FastAPI · Django · REST APIs · JWT</sub>
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=light" width="52" height="52" alt="Next.js" title="Next.js" />
+  <img src="https://skillicons.dev/icons?i=vue&theme=light" width="52" height="52" alt="Vue.js" title="Vue.js" />
+  <img src="https://skillicons.dev/icons?i=bootstrap&theme=light" width="52" height="52" alt="Bootstrap" title="Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=nestjs&theme=light" width="52" height="52" alt="NestJS" title="NestJS" />
+  <img src="https://skillicons.dev/icons?i=spring&theme=light" width="52" height="52" alt="Spring Boot" title="Spring Boot" />
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=light" width="52" height="52" alt="FastAPI" title="FastAPI" />
+  <img src="https://skillicons.dev/icons?i=django&theme=light" width="52" height="52" alt="Django" title="Django" />
+</p>
+
+Next.js · Vue.js · Bootstrap · NestJS · Spring Boot · FastAPI · Django
+
+<br />
+
+<p>
+  <b>Mobile & Desktop</b>
 </p>
 
 <p>
-  <b>Mobile & Desktop</b><br />
-  <img src="https://reactnative.dev/img/header_logo.svg" width="33" height="33" alt="React Native" title="React Native" />
-  <img src="https://cdn.simpleicons.org/expo/000020" width="33" height="33" alt="Expo" title="Expo" />
-  <img src="https://skillicons.dev/icons?i=flutter&amp;theme=light" width="33" height="33" alt="Flutter" title="Flutter" />
-  <img src="https://skillicons.dev/icons?i=androidstudio&amp;theme=light" width="33" height="33" alt="Android Studio" title="Android Studio" />
-  <img src="https://skillicons.dev/icons?i=electron&amp;theme=light" width="33" height="33" alt="Electron" title="Electron" />
-  <img src="https://reactnativepaper.com/static/apple-touch-icon-804424d277894ff97fe3f7346c39fc9d.png" width="33" height="33" alt="React Native Paper" title="React Native Paper" />
-  <br />
-  <sub>React Native · Expo · Flutter · Android Studio · Electron · React Native Paper</sub>
+  <img src="https://skillicons.dev/icons?i=flutter&theme=light" width="52" height="52" alt="Flutter" title="Flutter" />
+  <img src="https://skillicons.dev/icons?i=electron&theme=light" width="52" height="52" alt="Electron" title="Electron" />
+</p>
+
+Flutter · Electron
+
+<br />
+
+<p>
+  <b>Databases · Bancos de Dados</b>
 </p>
 
 <p>
-  <b>Databases · Bancos de dados</b><br />
-  <img src="https://skillicons.dev/icons?i=postgres&amp;theme=light" width="33" height="33" alt="PostgreSQL" title="PostgreSQL" />
-  <img src="https://skillicons.dev/icons?i=mysql&amp;theme=light" width="33" height="33" alt="MySQL" title="MySQL" />
-  <img src="https://skillicons.dev/icons?i=sqlite&amp;theme=light" width="33" height="33" alt="SQLite" title="SQLite" />
-  <img src="https://skillicons.dev/icons?i=mongodb&amp;theme=light" width="33" height="33" alt="MongoDB" title="MongoDB" />
-  <img src="https://skillicons.dev/icons?i=firebase&amp;theme=light" width="33" height="33" alt="Firebase" title="Firebase" />
-  <img src="https://skillicons.dev/icons?i=supabase&amp;theme=light" width="33" height="33" alt="Supabase" title="Supabase" />
-  <img src="https://skillicons.dev/icons?i=prisma&amp;theme=light" width="33" height="33" alt="Prisma" title="Prisma" />
-  <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/pgadmin.svg" width="33" height="33" alt="pgAdmin" title="pgAdmin" />
-  <br />
-  <sub>PostgreSQL · MySQL · SQLite · MongoDB · Firebase · Supabase · Prisma · pgAdmin</sub>
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=light" width="52" height="52" alt="MongoDB" title="MongoDB" />
+  <img src="https://skillicons.dev/icons?i=firebase&theme=light" width="52" height="52" alt="Firebase" title="Firebase" />
+  <img src="https://skillicons.dev/icons?i=supabase&theme=light" width="52" height="52" alt="Supabase" title="Supabase" />
+  <img src="https://cdn.jsdelivr.net/gh/selfhst/icons@main/svg/pgadmin.svg" width="52" height="52" alt="pgAdmin" title="pgAdmin" />
+</p>
+
+MongoDB · Firebase · Supabase · pgAdmin
+
+<br />
+
+<p>
+  <b>Cloud & Productivity · Cloud e Produtividade</b>
 </p>
 
 <p>
-  <b>DevOps & Cloud</b><br />
-  <img src="https://skillicons.dev/icons?i=docker&amp;theme=light" width="33" height="33" alt="Docker" title="Docker" />
-  <img src="https://skillicons.dev/icons?i=git&amp;theme=light" width="33" height="33" alt="Git" title="Git" />
-  <img src="https://skillicons.dev/icons?i=github&amp;theme=light" width="33" height="33" alt="GitHub" title="GitHub" />
-  <img src="https://skillicons.dev/icons?i=githubactions&amp;theme=light" width="33" height="33" alt="GitHub Actions" title="GitHub Actions" />
-  <img src="https://skillicons.dev/icons?i=bash&amp;theme=light" width="33" height="33" alt="Bash" title="Bash" />
-  <img src="https://skillicons.dev/icons?i=vercel&amp;theme=light" width="33" height="33" alt="Vercel" title="Vercel" />
-  <img src="https://cdn.simpleicons.org/render/000000" width="33" height="33" alt="Render" title="Render" />
-  <img src="https://skillicons.dev/icons?i=aws&amp;theme=light" width="33" height="33" alt="AWS" title="AWS" />
-  <br />
-  <sub>Docker · Git · GitHub · GitHub Actions · Bash · Vercel · Render · AWS</sub>
+  <img src="https://cdn.simpleicons.org/render/000000" width="52" height="52" alt="Render" title="Render" />
+  <img src="https://skillicons.dev/icons?i=aws&theme=light" width="52" height="52" alt="AWS" title="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" width="52" height="52" alt="Trello" title="Trello" />
+  <img src="https://cdn.simpleicons.org/miro/050038" width="52" height="52" alt="Miro" title="Miro" />
 </p>
 
-<p>
-  <b>Quality & Automation · Qualidade e automação</b><br />
-  <img src="https://skillicons.dev/icons?i=jest&amp;theme=light" width="33" height="33" alt="Jest" title="Jest" />
-  <img src="https://skillicons.dev/icons?i=vitest&amp;theme=light" width="33" height="33" alt="Vitest" title="Vitest" />
-  <img src="https://cdn.simpleicons.org/junit5/25A162" width="33" height="33" alt="JUnit" title="JUnit" />
-  <img src="https://skillicons.dev/icons?i=postman&amp;theme=light" width="33" height="33" alt="Postman" title="Postman" />
-  <img src="https://cdn.simpleicons.org/eslint/4B32C3" width="33" height="33" alt="ESLint" title="ESLint" />
-  <img src="https://cdn.simpleicons.org/prettier/F7B93E" width="33" height="33" alt="Prettier" title="Prettier" />
-  <img src="https://cdn.simpleicons.org/dependabot/025E8C" width="33" height="33" alt="Dependabot" title="Dependabot" />
-  <br />
-  <sub>Jest · Vitest · JUnit · Postman · ESLint · Prettier · Dependabot</sub>
-</p>
-
-<p>
-  <b>Development & Productivity</b><br />
-  <img src="https://skillicons.dev/icons?i=figma&amp;theme=light" width="33" height="33" alt="Figma" title="Figma — developer handoff" />
-  <img src="https://skillicons.dev/icons?i=notion&amp;theme=light" width="33" height="33" alt="Notion" title="Notion" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-original.svg" width="33" height="33" alt="Trello" title="Trello" />
-  <img src="https://skillicons.dev/icons?i=vscode&amp;theme=light" width="33" height="33" alt="VS Code" title="VS Code" />
-  <img src="https://skillicons.dev/icons?i=eclipse&amp;theme=light" width="33" height="33" alt="Eclipse" title="Eclipse" />
-  <img src="https://cdn.simpleicons.org/miro/050038" width="33" height="33" alt="Miro" title="Miro" />
-  <img src="https://cdn.simpleicons.org/clickup/7B68EE" width="33" height="33" alt="ClickUp" title="ClickUp" />
-  <br />
-  <sub>Figma (Dev) · Notion · Trello · VS Code · Eclipse · Miro · ClickUp</sub>
-</p>
+Render · AWS · Trello · Miro
 
 </div>
+
+<br />
 
 </details>
 
 ## Software Engineering & Product Ownership
 
 - **Engineering & Requirements · Engenharia e Requisitos:** requirements analysis, software architecture, UML, data modeling and technical documentation / análise de requisitos, arquitetura, UML, modelagem de dados e documentação técnica.
+
 - **Product Owner:** Scrum, Kanban, backlog, user stories and prioritization / Scrum, Kanban, backlog, histórias de usuário e priorização.
+
 - **HCI & Quality · IHC e Qualidade:** usability and communicability evaluation, software quality and code quality / avaliação de usabilidade e comunicabilidade, qualidade de software e de código.
+
 - **Research · Pesquisa:** research methodology and scientific writing / metodologia de pesquisa e escrita científica.
 
 ## Selected projects · Projetos em destaque
 
 - **[Aloya](https://github.com/astery-studio/aloya)** — Menstrual health mobile app · Product Owner, development and documentation. / App de saúde menstrual · Product Owner, desenvolvimento e documentação.
+
 - **[Vixe, tu sabe?](https://github.com/CSCAQXD/QUIZ-vixe-tu-sabe)** — Collective quiz for cultural mediation during school visits. / Quiz coletivo para mediação cultural em visitas escolares.
+
 - **[Social bias in LLMs](https://github.com/astery-studio/estudo-vieses-llms)** — Research on social bias and software quality in LLM-generated software. / Pesquisa sobre vieses sociais e qualidade em software gerado por LLMs.
 
 <details>
 <summary><b>More projects · Mais projetos</b></summary>
 
 - **[PEM-Ocara](https://github.com/Joao-Vitor-Rd/PEM-Ocara)** — Desktop application for the Procuradoria da Mulher. / Aplicação desktop para a Procuradoria da Mulher.
+
 - **[Agendamento Salão](https://github.com/CarlaCristinaSA/agendamento-salao)** — Academic beauty salon scheduling system. / Sistema acadêmico de agendamento para salão de beleza.
+
 - **[Pettiary](https://github.com/astery-studio/pettiary)** — Mobile pet care organizer. / Aplicativo mobile para organizar cuidados com pets.
 
 - [Lunar Cycle](https://github.com/astery-studio/lunar-cycle)
@@ -225,7 +284,7 @@ Minha experiência abrange desenvolvimento web e mobile, avaliação da Interaç
 <div align="center">
 
 <a href="https://www.credly.com/badges/bfe5b4c8-d00a-44a3-91fa-140726e90d5c/print">
-  <img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="95" alt="AWS Academy Graduate - Cloud Foundations - Training Badge" />
+  <img src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" width="110" alt="AWS Academy Graduate - Cloud Foundations - Training Badge" />
 </a>
 
 **AWS Academy Graduate - Cloud Foundations - Training Badge**
@@ -236,37 +295,59 @@ Minha experiência abrange desenvolvimento web e mobile, avaliação da Interaç
 
 </div>
 
+<br />
+
 ## GitHub activity · Minha atividade no GitHub
 
-<div align="center">
+<br />
 
-<a href="https://github.com/CarlaCristinaSA">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=CarlaCristinaSA&amp;show_icons=true&amp;title_color=A84470&amp;icon_color=C75B91&amp;text_color=873951&amp;bg_color=FFF4F8&amp;border_color=F2BDD1&amp;rank_icon=percentile" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/CarlaCristinaSA?tab=repositories">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlaCristinaSA&amp;layout=compact&amp;title_color=A84470&amp;text_color=873951&amp;bg_color=FFF4F8&amp;border_color=F2BDD1&amp;langs_count=8" alt="Most used languages" />
-</a>
-
-
-<a href="https://github.com/CarlaCristinaSA">
-<img width="95%" src="https://streak-stats.demolab.com/?user=CarlaCristinaSA&amp;background=FFF4F8&amp;border=F2BDD1&amp;ring=C75B91&amp;fire=D6669B&amp;currStreakNum=873951&amp;currStreakLabel=A84470&amp;sideNums=873951&amp;sideLabels=A84470&amp;dates=873951&amp;stroke=F2BDD1" alt="Total contributions, current and longest streak" />
-</a>
-
-<a href="https://github.com/CarlaCristinaSA">
-<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CarlaCristinaSA&amp;bg_color=FFF4F8&amp;color=873951&amp;line=C75B91&amp;point=A84470&amp;area=true&amp;area_color=F5BDD4&amp;border_color=F2BDD1&amp;custom_title=Carla%27s%20Contribution%20Graph" alt="Contribution activity graph for Carla Cristina" />
-</a>
-
-<sub>Language statistics reflect repository code composition, not proficiency. / As estatísticas de linguagens refletem o código dos repositórios, não o nível de domínio.</sub>
-
-<p>
-<a href="https://github.com/CarlaCristinaSA?tab=achievements"><img src="https://img.shields.io/badge/My%20achievements-FAD5E2?style=flat-square&amp;logo=github&amp;logoColor=873951" alt="Achievements" /></a>
-<a href="https://github.com/CarlaCristinaSA?tab=repositories"><img src="https://img.shields.io/badge/My%20repositories-FAD5E2?style=flat-square&amp;logo=github&amp;logoColor=873951" alt="Repositories" /></a>
-<a href="https://github.com/astery-studio"><img src="https://img.shields.io/badge/Astery%20Studio-FAD5E2?style=flat-square&amp;logo=github&amp;logoColor=873951" alt="Astery Studio" /></a>
+<p align="center">
+  <a href="https://github.com/CarlaCristinaSA">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=CarlaCristinaSA&amp;show_icons=true&amp;title_color=A84470&amp;icon_color=C75B91&amp;text_color=873951&amp;bg_color=FFF4F8&amp;border_color=F2BDD1&amp;rank_icon=percentile" alt="GitHub statistics" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/CarlaCristinaSA?tab=repositories">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CarlaCristinaSA&amp;layout=compact&amp;title_color=A84470&amp;text_color=873951&amp;bg_color=FFF4F8&amp;border_color=F2BDD1&amp;langs_count=8" alt="Most used languages" />
+  </a>
 </p>
 
-</div>
+<br />
 
-</details>
+<p align="center">
+  <a href="https://github.com/CarlaCristinaSA">
+    <img width="78%" src="https://streak-stats.demolab.com/?user=CarlaCristinaSA&amp;background=FFF4F8&amp;border=F2BDD1&amp;ring=C75B91&amp;fire=D6669B&amp;currStreakNum=873951&amp;currStreakLabel=A84470&amp;sideNums=873951&amp;sideLabels=A84470&amp;dates=873951&amp;stroke=F2BDD1" alt="Total contributions, current and longest streak" />
+  </a>
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/CarlaCristinaSA">
+    <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CarlaCristinaSA&amp;bg_color=FFF4F8&amp;color=873951&amp;line=C75B91&amp;point=A84470&amp;area=true&amp;area_color=F5BDD4&amp;border_color=F2BDD1&amp;custom_title=Carla%27s%20Contribution%20Graph" alt="Contribution activity graph for Carla Cristina" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Language statistics reflect repository code composition, not proficiency. / As estatísticas de linguagens refletem o código dos repositórios, não o nível de domínio.</sub>
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/CarlaCristinaSA?tab=achievements">
+    <img src="https://img.shields.io/badge/My%20achievements-FAD5E2?style=flat-square&amp;logo=github&amp;logoColor=873951" alt="Achievements" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/CarlaCristinaSA?tab=repositories">
+    <img src="https://img.shields.io/badge/My%20repositories-FAD5E2?style=flat-square&amp;logo=github&amp;logoColor=873951" alt="Repositories" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/astery-studio">
+    <img src="https://img.shields.io/badge/Astery%20Studio-FAD5E2?style=flat-square&amp;logo=github&amp;logoColor=873951" alt="Astery Studio" />
+  </a>
+</p>
+
+<br />
 
 <div align="center">
 
