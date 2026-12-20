@@ -351,7 +351,7 @@ Render · AWS · Trello · Miro
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Thank%20you%20for%20visiting!-FFC0CB?style=for-the-badge" alt="Thank you for visiting!" />
+  <samp>Thank you for visiting!</samp>
 
 </div>
 
